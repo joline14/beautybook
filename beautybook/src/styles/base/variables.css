@@ -1,0 +1,13 @@
+:root {
+    --bg: #faf9f6;
+    --text: #222;
+    --muted: #666;
+    --brand: #A27B5C;
+    --brand-contrast: #fff;
+    --surface: #fff;
+    --border: #e7e7e7;
+    --radius: 16px;
+    --shadow: 0 8px 24px rgba(0, 0, 0, .06);
+    --maxw: 1100px;
+    --gap: 24px;
+}
